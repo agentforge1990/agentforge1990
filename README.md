@@ -1,32 +1,55 @@
-# Alireza Mousavi | AgentForge AI
+<div align="center">
 
-**Applied AI engineering · AI agents · Workflow automation · Trading software**
+# ⚡ Alireza | AgentForge1990
+### AI Engineer • Custom AI Products • Trading Automation • AI Content Pipelines
 
-I'm Alireza Mousavi, a trader developing applied AI and automation projects under AgentForge AI. I focus on tools that help people find answers in documents, turn information into structured data, and automate repetitive work. My trading background includes developing an automated Expert Advisor with AI assistance.
+[![Discord](https://img.shields.io/badge/Discord-AgentForge1990-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+[![YouTube](https://img.shields.io/badge/YouTube-@TrailAndTradeAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TrailAndTradeAI)
+[![YouTube](https://img.shields.io/badge/YouTube-@DoDonyayeKaveh-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@DoDonyayeKaveh)
+[![Instagram](https://img.shields.io/badge/Instagram-agentforgeai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/agentforgeai)
+[![Telegram](https://img.shields.io/badge/Telegram-@agentforge1990-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/agentforge1990)
+[![Email](https://img.shields.io/badge/Email-agentforge1990@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agentforge1990@gmail.com)
 
-## How I can help
+</div>
 
-| Service | What we can build |
-| --- | --- |
-| **AI agents and assistants** | A focused assistant that gathers information, uses approved tools, and hands off decisions that need human review. |
-| **Document Q&A and knowledge search** | A RAG prototype that answers from your documents, cites relevant sources, and flags missing evidence. |
-| **Workflow and API automation** | Python workflows that connect APIs or webhooks, validate data, and deliver structured results or alerts. |
-| **Custom trading Expert Advisors** | An Expert Advisor based on your own strategy, with configurable entry, exit, sizing, and risk rules ready for backtesting. |
-| **Custom indicators and oscillators** | Chart indicators, oscillators, and optional alerts based on your formulas and signal rules. |
+---
 
-## Projects
+## 👋 About Me
 
-- **Automated trading Expert Advisor — developed with AI assistance.** Applied rule-based logic to a trading workflow.
-- **AI Market Intelligence Pipeline — planned portfolio project.** A Python project to collect financial news, produce structured summaries, and send selected updates to Telegram.
+I'm **Alireza**, an **AI Engineer** focused on building practical, end-to-end automated systems and custom AI products.
 
-## Technical focus
+- 🤖 **Custom AI Products:** Designing and shipping tailored AI agents, intelligent tools, and production automation workflows.
+- 📈 **Trading & Financial Markets Automation:** Building and automating **Indicators**, **Oscillators**, **Expert Advisors (EAs)**, and algorithmic trading bots.
+- 🎬 **AI Content & Social Pipelines:** End-to-end automated scripting, video generation, and publishing workflows for **YouTube** & **Instagram**.
 
-Python and API integration, structured model outputs, document retrieval, human review for AI workflows, and rule-based trading tools.
+---
 
-## Contact
+## 🛠️ Core Focus & Services
 
-For an AI project, tell me what you do manually today and what you want the tool to deliver. For a trading tool, share the platform and the rules or formulas you want to implement.
+| Area | What I Build |
+| :--- | :--- |
+| **🤖 Custom AI Engineering** | Autonomous agents, LLM-powered apps, API integrations, custom automation pipelines |
+| **📈 Algorithmic Trading** | Custom Indicators, Oscillators, Expert Advisors (MT4/MT5), TradingView scripts & trading bots |
+| **🎬 AI Media Automation** | Automated YouTube & Instagram scripting, AI video production & auto-upload systems |
 
-- **Email:** [agentforge1990@gmail.com](mailto:agentforge1990@gmail.com)
-- **Armenia:** [WhatsApp](https://wa.me/37494298244) · [Telegram](https://t.me/+37494298244)
-- **UK:** [Telegram](https://t.me/+447495831794)
+---
+
+## 🌐 Connect & Direct Contact
+
+- **GitHub:** [github.com/agentforge1990](https://github.com/agentforge1990)
+- **YouTube:** [@TrailAndTradeAI](https://youtube.com/@TrailAndTradeAI) • [@DoDonyayeKaveh](https://youtube.com/@DoDonyayeKaveh)
+- **Instagram:** [@agentforgeai](https://instagram.com/agentforgeai)
+- **Telegram:** [@agentforge1990](https://t.me/agentforge1990) • `AgentforgeAi`
+- **WhatsApp:** `@agentforgeai`
+- **Email:** `agentforge1990@gmail.com`
+
+### 📞 Phone / WhatsApp / Telegram
+- 🇮🇷 **Iran:** `+98 938 505 2829` — [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/989385052829) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+989385052829)
+- 🇬🇧 **UK:** `+44 7495 831794` — [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+447495831794)
+- 🇦🇲 **Armenia:** `+374 94 298 244` — [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/37494298244) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+37494298244)
+
+---
+
+<div align="center">
+  <i>Building intelligent systems that work while you sleep.</i> ⚡
+</div>
