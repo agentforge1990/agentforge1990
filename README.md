@@ -6,7 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-AgentForge1990-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 [![YouTube](https://img.shields.io/badge/YouTube-@TrailAndTradeAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@TrailAndTradeAI)
 [![YouTube](https://img.shields.io/badge/YouTube-@DoDonyayeKaveh-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@DoDonyayeKaveh)
-[![Instagram](https://img.shields.io/badge/Instagram-agentforgeai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/agentforgeai)
+[![Instagram](https://img.shields.io/badge/Instagram-agentforgeal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/agentforgeal)
 [![Telegram](https://img.shields.io/badge/Telegram-@agentforge1990-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/agentforge1990)
 [![Email](https://img.shields.io/badge/Email-agentforge1990@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agentforge1990@gmail.com)
 
@@ -38,7 +38,7 @@ I'm **Alireza**, an **AI Engineer** focused on building practical, end-to-end au
 
 - **GitHub:** [github.com/agentforge1990](https://github.com/agentforge1990)
 - **YouTube:** [@TrailAndTradeAI](https://youtube.com/@TrailAndTradeAI) • [@DoDonyayeKaveh](https://youtube.com/@DoDonyayeKaveh)
-- **Instagram:** [@agentforgeai](https://instagram.com/agentforgeai)
+- **Instagram:** [@agentforgeal](https://instagram.com/agentforgeal)
 - **Telegram:** [@agentforge1990](https://t.me/agentforge1990) • `AgentforgeAi`
 - **WhatsApp:** `@agentforgeai`
 - **Email:** `agentforge1990@gmail.com`
